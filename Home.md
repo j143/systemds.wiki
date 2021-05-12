@@ -56,3 +56,9 @@ mkdir: cannot create directory ‘/tmp/growpart.1598’: No space left on device
 FAILED: failed to make temp dir
 
 ```
+
+DHCP option sets:
+
+https://docs.aws.amazon.com/vpc/latest/userguide/VPC_DHCP_Options.html#CreatingaDHCPOptionSet
+
+
