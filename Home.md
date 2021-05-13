@@ -62,3 +62,9 @@ DHCP option sets:
 https://docs.aws.amazon.com/vpc/latest/userguide/VPC_DHCP_Options.html#CreatingaDHCPOptionSet
 
 https://stackoverflow.com/questions/33441873/aws-error-sudo-unable-to-resolve-host-ip-10-0-xx-xx
+
+
+**Expanding volume:**
+
+Amazon EC2 - https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
+Google Cloud VM - https://cloud.google.com/compute/docs/disks/working-with-persistent-disks#resize_pd
